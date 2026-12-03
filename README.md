@@ -2,7 +2,7 @@
 
 The Production Optimisation App provides an interactive workflow for experimental data processing, surrogate modelling, multi-objective optimisation, SHAP-based interpretability and Pareto solution analysis.
 
-Developed by the National Technical University of Athens (NTUA), the application is distributed as a standalone Windows desktop demonstration tool.
+Developed by the National Technical University of Athens (NTUA) within the PINK project, the application is distributed as a standalone Windows desktop demonstration tool.
 
 ## Windows Desktop Application — v1.0.34
 

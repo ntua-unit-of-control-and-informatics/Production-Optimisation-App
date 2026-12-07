@@ -7,8 +7,11 @@ Developed by the National Technical University of Athens (NTUA) within the PINK 
 ## Windows Desktop Application — v1.0.34
 
 <p>
-  <a href="https://github.com/ntua-unit-of-control-and-informatics/Production-Optimisation-App/releases">
+  <a href="https://github.com/ntua-unit-of-control-and-informatics/Production-Optimisation-App/releases/latest/download/Production.Optimisation.Demo.exe">
     <img src="https://img.shields.io/badge/Download-Windows%20App-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows App">
+  </a>
+  <a href="https://github.com/ntua-unit-of-control-and-informatics/Production-Optimisation-App/releases/latest/download/Licences_v1.0.34.zip">
+    <img src="https://img.shields.io/badge/Download-Licences-64748B?style=for-the-badge" alt="Download Licences">
   </a>
 </p>
 

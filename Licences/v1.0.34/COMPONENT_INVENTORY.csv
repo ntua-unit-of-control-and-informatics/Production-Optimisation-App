@@ -1,0 +1,57 @@
+﻿Component,Version,Scope,Primary licence summary (not exhaustive),Original notice count
+backports.tarfile,1.2.0,setuptools vendored,MIT,1
+cloudpickle,3.1.3,Python distribution,BSD-3-Clause,1
+colorama,0.4.6,Python distribution,BSD-3-Clause,1
+contourpy,1.3.2,Python distribution,BSD-3-Clause,1
+cycler,0.12.1,Python distribution,BSD-3-Clause,1
+et_xmlfile,2.0.0,Python distribution,MIT; additional Python licence text,3
+filelock,4.1.0,Python distribution,MIT,1
+fsspec,2026.9.0,Python distribution,BSD-3-Clause,1
+jaraco.context,6.1.0,setuptools vendored,MIT,1
+jaraco.functools,4.4.0,setuptools vendored,MIT,1
+jaraco.text,4.0.0,setuptools vendored,MIT,1
+Jinja2,3.1.6,Python distribution,BSD-3-Clause,1
+joblib,1.6.0,Python distribution,BSD-3-Clause,1
+kiwisolver,1.5.1,Python distribution,BSD-3-Clause,1
+MarkupSafe,3.0.3,Python distribution,BSD-3-Clause,1
+matplotlib,3.10.3,Python distribution,Matplotlib/PSF-style; bundled components and fonts have separate terms,3
+more-itertools,10.8.0,setuptools vendored,MIT,1
+mpmath,1.3.0,Python distribution,BSD,1
+networkx,3.4.2,Python distribution,BSD,1
+numpy,2.2.6,Python distribution,"BSD-3-Clause; bundled OpenBLAS, LAPACK and GCC runtime with exception",4
+openpyxl,3.1.5,Python distribution,MIT,1
+packaging,26.3,Python distribution,Apache-2.0 OR BSD-2-Clause,3
+pandas,2.2.3,Python distribution,BSD-3-Clause,1
+pillow,12.3.0,Python distribution,MIT-CMU; bundled codec and font-engine terms,1
+platformdirs,4.4.0,setuptools vendored,MIT,1
+pyparsing,3.3.3,Python distribution,MIT,1
+python-dateutil,3.0.0,Python distribution,Dual licence (see original text),1
+pytz,2026.6,Python distribution,MIT,1
+scikit-learn,1.5.2,Python distribution,BSD-3-Clause,2
+scipy,1.15.3,Python distribution,"BSD-3-Clause; bundled OpenBLAS, LAPACK and GCC runtime with exception",5
+setuptools,80.10.2,Python distribution,MIT; vendored components separately listed,3
+shap,0.46.0,Python distribution,MIT,1
+six,1.17.0,Python distribution,MIT,1
+slicer,0.0.8,Python distribution,MIT,1
+sympy,1.14.0,Python distribution,BSD,3
+tabulate,0.10.0,Python distribution,MIT,1
+threadpoolctl,3.8.0,Python distribution,BSD-3-Clause,1
+torch,2.10.0+cpu,Python distribution,BSD-3-Clause; extensive additional third-party terms,2
+tqdm,4.70.1,Python distribution,MPL-2.0 AND MIT; source archive included,1
+typing_extensions,4.16.0,Python distribution,PSF-2.0,1
+tzdata,2026.6,Python distribution,Apache-2.0; see original notices,2
+wxPython,4.2.3,Python distribution,wxWindows Library Licence 3.1; binary exception,2
+zstandard,0.25.0,Python distribution,BSD-3-Clause,1
+bzip2,1.0.8,Conda native / environment evidence,bzip2-1.0.8,1
+libexpat,2.10.0,Conda native / environment evidence,MIT,2
+libffi,3.4.8,Conda native / environment evidence,MIT,1
+libzlib,1.3.2,Conda native / environment evidence,Zlib,1
+openssl,3.5.9,Conda native / environment evidence,Apache-2.0,1
+packaging,26.3,Conda native / environment evidence,Apache-2.0 or BSD-2-Clause,4
+python,3.10.22,Conda native / environment evidence,PSF-2.0,2
+sqlite,3.54.1,Conda native / environment evidence,blessing,1
+tk,8.6.15,Conda native / environment evidence,TCL,3
+vc14_runtime,14.44.35208,Conda native / environment evidence,LicenseRef-MicrosoftVisualCpp2015-2022Runtime,2
+xz,5.8.4,Conda native / environment evidence,LGPL-2.1-or-later and GPL-2.0-or-later and 0BSD,5
+Nuitka,4.1.3,compiler_runtime_review,AGPLv3; Nuitka Runtime Library Exception v1.0; compiler evidence is not a claim all tools ship,14
+Matplotlib-bundled-data,3.10.3,bundled_data,DejaVu and STIX font terms,2

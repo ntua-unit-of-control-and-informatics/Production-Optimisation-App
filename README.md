@@ -55,7 +55,7 @@ For available downloads, release notes, functionality and current limitations, v
 
 The original application components developed by NTUA are licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](LICENSE-CC-BY-NC-SA.txt).
 
-Third-party software incorporated into the application remains subject to its respective original licences. The licence applicable to the original application components does not supersede the licence terms or rights granted by third-party software licences. Third-party notices for the distributed executable will be provided with its release.
+The third-party licences and notices associated with the Windows executable are available in the [Third-party licences — v1.0.34](Licences/v1.0.34/) directory.
 
 ## Acknowledgements
 
